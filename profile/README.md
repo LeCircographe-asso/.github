@@ -1,51 +1,23 @@
-# Le Circographe — Documentation
+# Le Circographe
 
-Documentation d'entree pour l'organisation Le Circographe.
+Application Rails de gestion associative pour Le Circographe, lieu des arts du cirque à Toulouse : membres, adhésions, cotisations, paiements, dons et présences.
 
-![Version](https://img.shields.io/badge/version-0.5.9.1-blue)
-![Rails](https://img.shields.io/badge/Rails-8.1.3-red)
-![Ruby](https://img.shields.io/badge/Ruby-4.0.1-red)
-![License](https://img.shields.io/badge/license-MIT-green)
+## Dépôts
 
-> Statut: active  
-> Derniere mise a jour: 2026-04-30
+| Dépôt | Rôle |
+|---|---|
+| [core](https://github.com/LeCircographe-asso/core) | L'application : code, documentation, déploiement |
+| [.github](https://github.com/LeCircographe-asso/.github) | Page de l'organisation et modèles d'issues par défaut |
 
-## Acces rapide
+## Documentation
 
-- Projet principal (code + docs vivantes): `le_circographe`
-- Guide contribution: `CONTRIBUTING.md`
-- Roadmap: `ROADMAP.md`
+Toute la documentation vit dans [`core/docs`](https://github.com/LeCircographe-asso/core/tree/dev/docs) :
 
-## Documentation recommandee
-
-La documentation de reference (fonctionnelle + technique) est maintenue dans le depot applicatif, pour eviter la derive entre plusieurs sources.
-
-Sections prioritaires a consulter:
-- Glossaire metier
-- Modele de domaine
-- Guide tests (RSpec only)
-- Architecture (services / controllers / models)
-- Deploiement
-
-## Conventions actuelles (rappel)
-
-- Tests: **RSpec uniquement**
-- Authentification: **native Rails 8** (pas Devise)
-- I18n: UI en francais actuellement, structure prete pour anglais
-
-## Archives
-
-Les anciennes documentations (historiques) restent consultables mais ne font plus foi.  
-En cas de conflit, la doc du repo applicatif est prioritaire.
+- [Glossaire](https://github.com/LeCircographe-asso/core/blob/dev/docs/glossary.md)
+- [Modèle de domaine](https://github.com/LeCircographe-asso/core/blob/dev/docs/domain_model.md)
+- [Paiements](https://github.com/LeCircographe-asso/core/blob/dev/docs/payments.md)
+- [Déploiement](https://github.com/LeCircographe-asso/core/blob/dev/docs/operations/deployment.md)
 
 ## Contribuer
 
-Voir `CONTRIBUTING.md` pour:
-- workflow de branches
-- conventions de commits
-- regles de revue
-- standards de qualite
-
----
-
-Si un lien est casse ou ambigu, ouvrir une PR `docs-only` pour correction rapide.
+Voir [CONTRIBUTING.md](https://github.com/LeCircographe-asso/.github/blob/master/CONTRIBUTING.md).
